@@ -34,7 +34,8 @@
       "skitter_shell7",
       "skitter_shell8",
       "spitter",
-      "walker"
+      "walker",
+      "marine_native"
     ],
     "base": [
       "bloater",
@@ -56,7 +57,8 @@
       "skitter_debris",
       "spitter_corpse",
       "tbloom",
-      "tprops2"
+      "tprops2",
+      "marine_native"
     ]
   },
   "excluded": [],
@@ -2382,10 +2384,124 @@
       "bytes": 2296740,
       "rawSha256": "60bafc47bb49f1605b7845ee55b9b708c11e77514bc42e4ae22ccbd92ff57467",
       "sha256": "af09ee03b2a081bd6e7ee3b1f8fe870bf5fafc67acd6ab6c15b7ca3aba6ec2c6"
+    },
+    "pc/marine_native-0.ktx.gz": {
+      "rawBytes": 16777284,
+      "bytes": 4571404,
+      "rawSha256": "ff24f9796cf3864c30ff0e556dd2c1a1d9bda72d6676e04f1f9acb8d2ede4c97",
+      "sha256": "f254a39ecd4a0e9124066c7cb872c16de56138a5c2077200f4f5f85f2293aa49"
+    },
+    "pc/marine_native-1.ktx.gz": {
+      "rawBytes": 16777284,
+      "bytes": 8612183,
+      "rawSha256": "e655ea84b5d86f2120fe39a445d6c8ea7352b00f0a141be66e5313bbfacd38d9",
+      "sha256": "587e8a201e7a70228ae9e48db41e13a3ce9c123af98366b7d7dddc15813f51cf"
+    },
+    "pc/marine_native-2.ktx.gz": {
+      "rawBytes": 16777284,
+      "bytes": 8544284,
+      "rawSha256": "d5e979101ad9b952822bd88996011d41d91630d6f2adfe35fbaa1721d7932979",
+      "sha256": "0f303dc21c3009d3e66a15280f2bef48afa330adb4943f009be3966a98df8e8e"
+    },
+    "pc/marine_native-3.ktx.gz": {
+      "rawBytes": 2097220,
+      "bytes": 914495,
+      "rawSha256": "ff69c2cfa5277fba7b49cf48ab2677fd8b4ea80213caad4d41de8baf50feb817",
+      "sha256": "e652161c1a68694e53123f760fa2c31342ce7813b929dd84afdda965b9abfeba"
+    },
+    "base/marine_native-0.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 805818,
+      "rawSha256": "73aa47efea43b406b488a7c6560b9cff863b37c9576d9f6f4452f37f2b103e55",
+      "sha256": "e38842f390090f903ca27d542908786decb60ba2fb3ec65aa2053f87adcf07eb"
+    },
+    "base/marine_native-1.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 699552,
+      "rawSha256": "933f810a3b094d67d612c31b17fc7cccb87e703ce6ef755a5734ea29087dbe25",
+      "sha256": "8075c8b2ef983812165ad0ca7a6b2b9acbcda4dccf030eb20ba2bfdacb248516"
+    },
+    "base/marine_native-2.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 763965,
+      "rawSha256": "28134f04ea3de4378ce2dc8dc6aed2c304d7d95a87b6828f332733e891df2bb7",
+      "sha256": "fb4977f7bd0799a73b119ddaa54a1147b30fa1377e862d64175ecc6fabb306f2"
+    },
+    "base/marine_native-3.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 1111047,
+      "rawSha256": "bc36b5eaa9f44fd524e38969f85ee14dd9344f98963128bbf0223768dd72283a",
+      "sha256": "9b2036606e1c41d7bc00929fb745525e921ffd58e0c455079133644abc0fd944"
+    },
+    "base/marine_native-4.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 1779449,
+      "rawSha256": "ad4486316a45b893642fed713dca8575b1d551fb7c37715c84db016739ebd11b",
+      "sha256": "00e76c6863cfd4fb8ca5f5b2ac17cf60c905a29b3f118e76cb93f621c2827cba"
+    },
+    "base/marine_native-5.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 1950839,
+      "rawSha256": "b7fd63b6fd3df5811c7617929b6e9dcc9c3b966e038fadef11ff379ba3c9661b",
+      "sha256": "2038a7fef45eb13a270db307078d4c3779bce6b850563db3465945860a56b4a2"
+    },
+    "base/marine_native-6.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 1962494,
+      "rawSha256": "618795f115323bcee7632490a73214436ce43534382b17a3d9fc8257f6abfac4",
+      "sha256": "c7fc4dd29cde69e984010ef0ed3acbcf92663eed3f24abfbf83c441e7d9a5b12"
+    },
+    "base/marine_native-7.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 1900609,
+      "rawSha256": "e7eef9dc5b9a77c8508a7dd37de7b1fc2f41e5931e60c3f310b000b90a46b486",
+      "sha256": "dbaa9cc077e8721355df0d8ac75b8656a149a4c304639fa1629dabce5d47be6f"
+    },
+    "base/marine_native-8.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 1969641,
+      "rawSha256": "f607fb45eb4016547171ffdf5a80cad3edc8ae0d5a0846655b1a4d17b984f6e3",
+      "sha256": "1b953a58a3e44739d0a3395a6ccc29ecb3c4d90c847b74fe073c150f1d8c38d6"
+    },
+    "base/marine_native-9.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 1985521,
+      "rawSha256": "cc7c10d946c3bb22e8412b05fce2820ab44e6a985f81a4cea9112af77f8e5009",
+      "sha256": "0b0aa9ba6414120689452d3ccd3e60924b5f17eb6da2abae571da0b2937dac18"
+    },
+    "base/marine_native-10.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 1891520,
+      "rawSha256": "79db7c155a474ddf59d246f0ecdf89e0f553329df517bd73dc1b5f0b5abdb5f8",
+      "sha256": "b4270e0cf5cbc3c7da99465872cd141d069c89c63a367758c99457aaf91c00a9"
+    },
+    "base/marine_native-11.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 1882963,
+      "rawSha256": "cc94fe35578dc0db734b3e0ea433277aadccbf829545510775804ed111700540",
+      "sha256": "c7307f21fc76af065c38719c6d0e9ec36c7a11e26ecd6a831da2630d8a379c6d"
+    },
+    "base/marine_native-12.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 1970107,
+      "rawSha256": "24d3769e5d25c97d0c2a9977ffd4d8093ac213caad6e71714ba27005c95f5158",
+      "sha256": "313a9b498d325a18afcadbe8bab8cd85d03f63f9eac0fbc58a55b2fa1c304989"
+    },
+    "base/marine_native-13.ktx.gz": {
+      "rawBytes": 4194372,
+      "bytes": 1988983,
+      "rawSha256": "a5eab7c8143015a81a56442d71f37a0c78212b2c8459f68e1e315f67f2978e78",
+      "sha256": "aa400a335fd706dfe16368ed714c38ea6f633f847c0d34b1663f0f17409ebb11"
+    },
+    "base/marine_native-14.ktx.gz": {
+      "rawBytes": 2097220,
+      "bytes": 527258,
+      "rawSha256": "4cf8b99a1ac98ab869326ca874473399193dc6c23f020c404251b314b2d9cc06",
+      "sha256": "9ebd00493ef5433e1189b8c3914daa8b54a90397bce04cb6685abcfce84c58c7"
     }
   },
-  "rawBytes": 3407655116,
-  "bytes": 1246648471,
+  "rawBytes": 3520902616,
+  "bytes": 1292480603,
   "quality": {
     "sentinel": {
       "baseline": "Approved runtime PC pixels, not native 3D master",

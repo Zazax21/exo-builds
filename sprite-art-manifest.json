@@ -1,4 +1,318 @@
 {
+  "actors": {
+    "tether-v029-r001/attack/attack-0000.bin.gz": {
+      "bytes": 292572,
+      "sha256": "260c42d5f060637960862a049b68bba269a3bb38b99ffb6e452bbc8d75deb081"
+    },
+    "tether-v029-r001/attack/attack-0008.bin.gz": {
+      "bytes": 297806,
+      "sha256": "159aad64e646de6332149309c768cb6e34fe9b0497b87f60de96d67e98fdb4c1"
+    },
+    "tether-v029-r001/attack/attack-0016.bin.gz": {
+      "bytes": 456320,
+      "sha256": "2ede4156450e012450e069a69e1ecbbfc99663fd86a60499cab739bac98dd8c7"
+    },
+    "tether-v029-r001/attack/attack-0024.bin.gz": {
+      "bytes": 783460,
+      "sha256": "68ff31dece9d3813d4c0ff8340aabcfca5cc7c08046da5894163a5e42159565c"
+    },
+    "tether-v029-r001/attack/attack-0032.bin.gz": {
+      "bytes": 786745,
+      "sha256": "560b9a2e8671a9afe5624add566ac1f519dda0f2f25426fa720467af3a035ce0"
+    },
+    "tether-v029-r001/attack/attack-0040.bin.gz": {
+      "bytes": 645260,
+      "sha256": "6ebde4ec7b8b20debbd2bdb0e3c913bf36289c6616dff850e15e970def681258"
+    },
+    "tether-v029-r001/attack/attack-0048.bin.gz": {
+      "bytes": 618385,
+      "sha256": "6684be604637b80908a22c4a473ecadf8fdc15462ab914c4b1f938d9fac17034"
+    },
+    "tether-v029-r001/attack/attack-0056.bin.gz": {
+      "bytes": 506824,
+      "sha256": "83ac95efdc28592ae5b85c567a1b21e2cc88378944f0066797eae652bf116084"
+    },
+    "tether-v029-r001/attack/attack-0064.bin.gz": {
+      "bytes": 763259,
+      "sha256": "f0634218347c7325d69b797c702f5afeb9e572d126967410d1e844910473e6f0"
+    },
+    "tether-v029-r001/attack/attack-0072.bin.gz": {
+      "bytes": 708421,
+      "sha256": "6173129311bec158a79e085853866aabbb43b57753c83888a54eaa91266c4f6a"
+    },
+    "tether-v029-r001/attack/attack-0080.bin.gz": {
+      "bytes": 769403,
+      "sha256": "688a3c9e80793b3e3f764abf3f2dacd0420134135f3ab5924dfda820715eb50d"
+    },
+    "tether-v029-r001/attack/attack-0088.bin.gz": {
+      "bytes": 649682,
+      "sha256": "1c7a307d203d7f5ed794718984139dce2c785db0972f8856d9978fbca88c4c7f"
+    },
+    "tether-v029-r001/attack/attack-0096.bin.gz": {
+      "bytes": 612759,
+      "sha256": "9dc16566f07286906a3511904ad1219971a10bcbfe01c6a71d34fcdbe03b06d6"
+    },
+    "tether-v029-r001/attack/attack-0104.bin.gz": {
+      "bytes": 271993,
+      "sha256": "f25f8c20925fcb569ba5bd126e75ae34598783ba95b17a7669254a9cf5b560a9"
+    },
+    "tether-v029-r001/attack/basis.bin.gz": {
+      "bytes": 2500459,
+      "sha256": "1fe938a25e4cf294548da29e9a89e1ad2c8926b59befcb7624bc44e594ed52a5"
+    },
+    "tether-v029-r001/attack/palette.bin.gz": {
+      "bytes": 132584,
+      "sha256": "1874d27ad911ee07bbdf56891634c450972dd753d9ef39acc3ca9935f1dc531c"
+    },
+    "tether-v029-r001/bloom-binding.json": {
+      "bytes": 236463,
+      "sha256": "31dcc3f6d53eaf76337db0364f80cbcaab59b80cd4c5a344473c9f72fd28066c"
+    },
+    "tether-v029-r001/death/basis.bin.gz": {
+      "bytes": 2500459,
+      "sha256": "1fe938a25e4cf294548da29e9a89e1ad2c8926b59befcb7624bc44e594ed52a5"
+    },
+    "tether-v029-r001/death/death-0000.bin.gz": {
+      "bytes": 677104,
+      "sha256": "4a1e0173701a38e3f634f9dabd47297ad44dc0f360b4e0aaa551859f2b6e6761"
+    },
+    "tether-v029-r001/death/death-0008.bin.gz": {
+      "bytes": 937384,
+      "sha256": "7e01e594bd034c822cd9546386e8b29e54fee375a391021530d68af8666e9e2a"
+    },
+    "tether-v029-r001/death/death-0016.bin.gz": {
+      "bytes": 1263187,
+      "sha256": "595e321041585ebf98f947ab7992c810882e53f55ac9f421eefdc0bde9ad58d4"
+    },
+    "tether-v029-r001/death/death-0024.bin.gz": {
+      "bytes": 1254659,
+      "sha256": "143e944196544248b04c7cfdaed5243179ef0a4d50b7b5e4b15ce59a0e95bc31"
+    },
+    "tether-v029-r001/death/death-0032.bin.gz": {
+      "bytes": 1342727,
+      "sha256": "42540c5056ebf0f108182f161c8c9fc50b3f64ab25b7e4e26fc03d49f87280a2"
+    },
+    "tether-v029-r001/death/death-0040.bin.gz": {
+      "bytes": 1428652,
+      "sha256": "4a7839c8ca7d992e1de6a97821ad932f4b5514b26f4a26eee2daa538018bb57c"
+    },
+    "tether-v029-r001/death/death-0048.bin.gz": {
+      "bytes": 1326329,
+      "sha256": "0afe5b45dcfbc83b0cd27f0aac30b7dd8ece34fcfb282f453d6cece00b320ff0"
+    },
+    "tether-v029-r001/death/death-0056.bin.gz": {
+      "bytes": 1422482,
+      "sha256": "7a8c1fd9f5f9cb1ec964d6c5578f7ef847133836e9a9a274f541b2ac3ce5d72e"
+    },
+    "tether-v029-r001/death/death-0064.bin.gz": {
+      "bytes": 754132,
+      "sha256": "f1c5410d8f9cf5bb0184b46802660c88d7a94d6c15de14b8c0edbb272c9aad81"
+    },
+    "tether-v029-r001/death/death-0072.bin.gz": {
+      "bytes": 808749,
+      "sha256": "34e9c723161272317a8ba48f0b763f2f313fcfa6347da30633b2a291375ec130"
+    },
+    "tether-v029-r001/death/death-0080.bin.gz": {
+      "bytes": 790140,
+      "sha256": "1e6c70dcc9733bc06c125bfeb1460c840e923c34b4db07e89babc80cde06c3bc"
+    },
+    "tether-v029-r001/death/death-0088.bin.gz": {
+      "bytes": 588388,
+      "sha256": "c4068445cab235661d2e7bc6d6973785770a6ce96e7441820d54b89fd46790a6"
+    },
+    "tether-v029-r001/death/death-0096.bin.gz": {
+      "bytes": 386268,
+      "sha256": "20bb6b568235d67cf837f8fcca90cbf6fd8e69bdbf101c84ce2ddf95e50c6ac6"
+    },
+    "tether-v029-r001/death/death-0104.bin.gz": {
+      "bytes": 386268,
+      "sha256": "20bb6b568235d67cf837f8fcca90cbf6fd8e69bdbf101c84ce2ddf95e50c6ac6"
+    },
+    "tether-v029-r001/death/death-0112.bin.gz": {
+      "bytes": 386268,
+      "sha256": "20bb6b568235d67cf837f8fcca90cbf6fd8e69bdbf101c84ce2ddf95e50c6ac6"
+    },
+    "tether-v029-r001/death/death-0120.bin.gz": {
+      "bytes": 386268,
+      "sha256": "20bb6b568235d67cf837f8fcca90cbf6fd8e69bdbf101c84ce2ddf95e50c6ac6"
+    },
+    "tether-v029-r001/death/death-0128.bin.gz": {
+      "bytes": 386268,
+      "sha256": "20bb6b568235d67cf837f8fcca90cbf6fd8e69bdbf101c84ce2ddf95e50c6ac6"
+    },
+    "tether-v029-r001/death/death-0136.bin.gz": {
+      "bytes": 386268,
+      "sha256": "20bb6b568235d67cf837f8fcca90cbf6fd8e69bdbf101c84ce2ddf95e50c6ac6"
+    },
+    "tether-v029-r001/death/death-0144.bin.gz": {
+      "bytes": 380934,
+      "sha256": "a741733488cf5ff079dd77c2d759b10ab18a3bc049f7618bf045b646a1e7c18a"
+    },
+    "tether-v029-r001/death/palette.bin.gz": {
+      "bytes": 120639,
+      "sha256": "2b334059d51aa15e0e8948c1cb9059b48c59514652d7934507b09e6d28d585be"
+    },
+    "tether-v029-r001/geometry.json": {
+      "bytes": 2112299,
+      "sha256": "6708650ea9f489f3a876a82b1de9adf5d06d62dfdeb692574d32c0b04ffeb8c7"
+    },
+    "tether-v029-r001/grapple-binding-r002.json": {
+      "bytes": 15521,
+      "sha256": "ef114dc5183b59fe8f0ccb85d7e44f83932eb813294adbd32dc3e13be05c5ee9"
+    },
+    "tether-v029-r001/idle/basis.bin.gz": {
+      "bytes": 2500459,
+      "sha256": "1fe938a25e4cf294548da29e9a89e1ad2c8926b59befcb7624bc44e594ed52a5"
+    },
+    "tether-v029-r001/idle/idle-0000.bin.gz": {
+      "bytes": 292572,
+      "sha256": "260c42d5f060637960862a049b68bba269a3bb38b99ffb6e452bbc8d75deb081"
+    },
+    "tether-v029-r001/idle/idle-0008.bin.gz": {
+      "bytes": 297806,
+      "sha256": "159aad64e646de6332149309c768cb6e34fe9b0497b87f60de96d67e98fdb4c1"
+    },
+    "tether-v029-r001/idle/idle-0016.bin.gz": {
+      "bytes": 329239,
+      "sha256": "c740be3e489bd1dc6153dcf2b051891bb4099493926e38ef81f6c91ad3b2801b"
+    },
+    "tether-v029-r001/idle/idle-0024.bin.gz": {
+      "bytes": 387225,
+      "sha256": "801b09add16e97aaa51999116f92af507640a632b3ca645a7deabe6f5250e4ff"
+    },
+    "tether-v029-r001/idle/idle-0032.bin.gz": {
+      "bytes": 344925,
+      "sha256": "6663d8532ea52eedb01e25877f0e4868862b7c63ba2a17bc5e388213e8b2c713"
+    },
+    "tether-v029-r001/idle/idle-0040.bin.gz": {
+      "bytes": 266684,
+      "sha256": "f05f359dd8bb2e27fd70e1d0b253129fe1a8e4b061de1dc0a51810cf12f2587e"
+    },
+    "tether-v029-r001/idle/idle-0048.bin.gz": {
+      "bytes": 361771,
+      "sha256": "3e27fddd1920046e8c81bf4e2bde287a50e325c8de14c02893590d8b727dd80c"
+    },
+    "tether-v029-r001/idle/idle-0056.bin.gz": {
+      "bytes": 252232,
+      "sha256": "0ba64676150a2e9e21150d46deb0a8dbb73bc80c7b2e0c5af68e55110629c970"
+    },
+    "tether-v029-r001/idle/palette.bin.gz": {
+      "bytes": 35871,
+      "sha256": "c2c6095cd126609e3508fcd369b31395187f0b2e050eedfd457de76ae18770c6"
+    },
+    "tether-v029-r001/ids.bin.gz": {
+      "bytes": 21328,
+      "sha256": "d5dda9bb537b3c851974096677ba940605a7b8045bf720867353246905b65678"
+    },
+    "tether-v029-r001/move/basis.bin.gz": {
+      "bytes": 2499708,
+      "sha256": "eadf055b38c01e5203eaedf9860d7871511d1e7c5e1934f55a16a19594fbe7b0"
+    },
+    "tether-v029-r001/move/move-0000.bin.gz": {
+      "bytes": 1094898,
+      "sha256": "bcce19099c938e000e70e1d8f61c5ebd9eac49c2a84c913a36e0d8d41fc9c93e"
+    },
+    "tether-v029-r001/move/move-0008.bin.gz": {
+      "bytes": 1467171,
+      "sha256": "9bc6bad2e68206d5ba0da622c9f0537180bdf65ec5756e82e6ccf6c5fa7e8e72"
+    },
+    "tether-v029-r001/move/move-0016.bin.gz": {
+      "bytes": 1531514,
+      "sha256": "d104397a90c663ea57ff439106c34bf60265c19d87f927520db3d47d27e374b6"
+    },
+    "tether-v029-r001/move/move-0024.bin.gz": {
+      "bytes": 1373801,
+      "sha256": "df7333c1ab377d42decfeeacb09a059ca540b4889665eaba6852813391bff63d"
+    },
+    "tether-v029-r001/move/move-0032.bin.gz": {
+      "bytes": 845471,
+      "sha256": "c0d51ef3b2b34cb65f166a679643d9d1c48444c9dc0191e6c830065d8c89db95"
+    },
+    "tether-v029-r001/move/palette.bin.gz": {
+      "bytes": 49376,
+      "sha256": "903732e7954d4c5c175d12e650a15d5cc05a7f050e73fe26aaef15d8972e1da4"
+    },
+    "tether-v029-r001/pbr/colour-astc.ktx.gz": {
+      "bytes": 21175733,
+      "sha256": "a3b764c295ebedd920d81f6d086528168c92c40bd626601e4930f88b04b48deb"
+    },
+    "tether-v029-r001/pbr/colour-bc7.ktx.gz": {
+      "bytes": 20124125,
+      "sha256": "5a8e7eccdd1ba79bd6e392e3a324eceaca3b951f254a777af41b2b5c29b7d346"
+    },
+    "tether-v029-r001/pbr/colour.webp": {
+      "bytes": 14700026,
+      "sha256": "344250ebe5b1c73cb4d0a8bfa6b66961f25dca1c3f46e900214b193123642606"
+    },
+    "tether-v029-r001/pbr/normal-astc.ktx.gz": {
+      "bytes": 8678705,
+      "sha256": "c8d78176eeb519bc6d8f0746898234ad20a93b6b717dd29bf70825bdf0f4d5a3"
+    },
+    "tether-v029-r001/pbr/normal-bc7.ktx.gz": {
+      "bytes": 7444229,
+      "sha256": "bd534e90788d68509072c52905650d97422ab0838c43b8331799a02d10ee0ff9"
+    },
+    "tether-v029-r001/pbr/normal.webp": {
+      "bytes": 4165890,
+      "sha256": "f38c6e5ca0947d8d16896ce45ed4b59173a9512b019b96296ac001d18cd1c3a2"
+    },
+    "tether-v029-r001/pbr/orm-astc.ktx.gz": {
+      "bytes": 10872188,
+      "sha256": "4f9ebad1eca21071fa3552ef4739249f655adf602c1a7c23b61069dba2b84cb2"
+    },
+    "tether-v029-r001/pbr/orm-bc7.ktx.gz": {
+      "bytes": 9753191,
+      "sha256": "3e0501f0b9e4d3a4deae0784fd89f5130e4bf9425aae7867d23057305c3f8806"
+    },
+    "tether-v029-r001/pbr/orm.webp": {
+      "bytes": 4574940,
+      "sha256": "3aedd00d2ef4e71c8a91d7c4ba598a309f4c3fef280371234e7678520e613e1b"
+    },
+    "tether-v029-r001/pbr/textures.json": {
+      "bytes": 376,
+      "sha256": "ffd5da3ccb5192aecf12e1fcaa1d993a012e617501c51db0511ecdbe451d46e4"
+    },
+    "tether-v029-r001/transport.json": {
+      "bytes": 4173,
+      "sha256": "a5315ea12d64ed10d10cdf5743c7942e1376ae90d94893ade32546bc12e9785d"
+    },
+    "tether-v029-r001/walk/basis.bin.gz": {
+      "bytes": 2500317,
+      "sha256": "b7f97477ab2b7c0682d17ccf0c0e5aa5f00767e713fa5c5ed040a0b06bb71d99"
+    },
+    "tether-v029-r001/walk/palette.bin.gz": {
+      "bytes": 64698,
+      "sha256": "612cea2ddf730d385ef28727a2ac0e8ea3db86377b1b5b53e2d522541d2de97a"
+    },
+    "tether-v029-r001/walk/walk-0000.bin.gz": {
+      "bytes": 845604,
+      "sha256": "2e9395508854446398d431ff0348298cc5f66061d9609100a2efffedf45a7cc4"
+    },
+    "tether-v029-r001/walk/walk-0008.bin.gz": {
+      "bytes": 1030639,
+      "sha256": "b26528bf77f75a8d73fb56fba3ea674c07bb5ac0e6ef75c4086a77425b2ca33e"
+    },
+    "tether-v029-r001/walk/walk-0016.bin.gz": {
+      "bytes": 1150356,
+      "sha256": "63af54288d76dcf3527471796db11e9d0740263d472c88e8b2e58f3abf470255"
+    },
+    "tether-v029-r001/walk/walk-0024.bin.gz": {
+      "bytes": 1095031,
+      "sha256": "ddec3567554f6ae6e47b8201e2c0e1aeddd55d860bb153912f8970fd94e014f5"
+    },
+    "tether-v029-r001/walk/walk-0032.bin.gz": {
+      "bytes": 1047097,
+      "sha256": "baf6a58233f5aee48abfc354b4dabdf11b1335e1f0efcb396c010bc341b02ee6"
+    },
+    "tether-v029-r001/walk/walk-0040.bin.gz": {
+      "bytes": 1143543,
+      "sha256": "b9733e830e32b6103defc6c7da558227a22c330fc41150c27f9c52ff2c277d6b"
+    },
+    "tether-v029-r001/walk/walk-0048.bin.gz": {
+      "bytes": 1631,
+      "sha256": "662f5e359b48843d88e742b5a94c7754ae3e9638ec4ff766fea7743f0c319fd6"
+    }
+  },
   "files": {
     "astc/bloater-0.ktx": {
       "bytes": 1871492,
@@ -128,6 +442,66 @@
       "bytes": 32836,
       "sha256": "498a0753e9b501524e5cc18a21295a3afd7228aff077a618f642546c67ff77ec"
     },
+    "astc/marine_native-0.ktx": {
+      "bytes": 4194372,
+      "sha256": "a79445807a30facb719c9fca353da211ff89f4e77fb6984bf4617d373fbecabf"
+    },
+    "astc/marine_native-1.ktx": {
+      "bytes": 4194372,
+      "sha256": "57cbc17570852c88269b99dcd0504394945b47835ebf5d787a5311fc79c904c7"
+    },
+    "astc/marine_native-10.ktx": {
+      "bytes": 4194372,
+      "sha256": "7c5a8ac649b7762e2f5a414cfeacc2e1b8332b5c5f70f0081d665d13e51c9f22"
+    },
+    "astc/marine_native-11.ktx": {
+      "bytes": 4194372,
+      "sha256": "254cd8014a96c189cb5cfc0eb52c337fde54b2c39f5493bf90c2151acb2762bc"
+    },
+    "astc/marine_native-12.ktx": {
+      "bytes": 4194372,
+      "sha256": "c1f101470d79daccaebdc8b1aaf1adc20b0866126fc5363865d9abe38ba07491"
+    },
+    "astc/marine_native-13.ktx": {
+      "bytes": 4194372,
+      "sha256": "1e24ce2091e874546df702f291f5c4606d288daa76ce4b33fb0a6a0b89484a07"
+    },
+    "astc/marine_native-14.ktx": {
+      "bytes": 2097220,
+      "sha256": "2a6ee019ee466ca716f31da2d3f80df79ee98d6d06803e0d11244422240f7f97"
+    },
+    "astc/marine_native-2.ktx": {
+      "bytes": 4194372,
+      "sha256": "d446af6eeb7e95eff7c96d596a32ed6782fb9219236a96d94bad1911f536fe76"
+    },
+    "astc/marine_native-3.ktx": {
+      "bytes": 4194372,
+      "sha256": "f89e7a8b3248d3b214f9e4b5f3ddd1a43c7eafc96795036f00f00bc4251ab2cd"
+    },
+    "astc/marine_native-4.ktx": {
+      "bytes": 4194372,
+      "sha256": "77dbe2d8c136ea195f87edcc34fa0702241cc5e5ae6eb4dad8e12e8f8c1834f6"
+    },
+    "astc/marine_native-5.ktx": {
+      "bytes": 4194372,
+      "sha256": "25916031482c6eeb371f1debe4a895574dfa8080aa61eb1fe75934eca67abb8d"
+    },
+    "astc/marine_native-6.ktx": {
+      "bytes": 4194372,
+      "sha256": "f1ba1631f55a4fea1a12d8dadcb394d31e49e235c316332323d8e50d1fbbbe09"
+    },
+    "astc/marine_native-7.ktx": {
+      "bytes": 4194372,
+      "sha256": "3266ed2edc067fc292487207da63f45a7c7f4d38721b8b9bf258c9ac6ad3501a"
+    },
+    "astc/marine_native-8.ktx": {
+      "bytes": 4194372,
+      "sha256": "d1e1322f3a5b428dd75aea6035f6b52d0ae08cad0859d82d58389bc7f49b2dce"
+    },
+    "astc/marine_native-9.ktx": {
+      "bytes": 4194372,
+      "sha256": "6f724a64d5ffa3d4ce1267a732de62aeac6f6003f218cd9f6d570cb66cf9733e"
+    },
     "astc/screamer-0.ktx": {
       "bytes": 1871492,
       "sha256": "13a4e50dcb15c7ae6769005db0cba6c19ad90fb3b290942baad5b4ddcdda822b"
@@ -215,6 +589,10 @@
     "astc/skitter_debris-0_n.ktx": {
       "bytes": 2116,
       "sha256": "3f4662f98bd7d652821a6cb92bbeb55304d80a377a7d0ff22787daf245c8fbeb"
+    },
+    "astc/tether-0.ktx": {
+      "bytes": 131140,
+      "sha256": "b894718dfc5d1b71fb119d8e6c9a4348b36fb705db9b8aa03cec36bf608ce991"
     },
     "bloater-0.webp": {
       "bytes": 3711776,
@@ -407,6 +785,134 @@
     "marine_elevated.meta.json": {
       "bytes": 5225,
       "sha256": "2e6cccacdbd31cef2c790224cf23b01a6fe41d70a14e671fbdb37a27a19a6d0a"
+    },
+    "marine_native-0.webp": {
+      "bytes": 1602118,
+      "sha256": "290fd1b6dc7c53269a0014b8cf10651983ccee60163ce29cc33f42f4b8bd2fd1"
+    },
+    "marine_native-0_n.webp": {
+      "bytes": 524566,
+      "sha256": "9a2f6ab98a24c4bee5dc1d5e19cad2f16068a5c54e2b387eae431e55d5fe2860"
+    },
+    "marine_native-1.webp": {
+      "bytes": 1419712,
+      "sha256": "d606f2ef44006ba3ed23038a2a21d559aee5c777d0c0ade22f349205ad989703"
+    },
+    "marine_native-10.webp": {
+      "bytes": 3870718,
+      "sha256": "12a1f8571c64c5959b7bc67a3b7eb4000dac7b31432d9bb772ff43a285c1d8fe"
+    },
+    "marine_native-10_n.webp": {
+      "bytes": 1209348,
+      "sha256": "c7ee22a63029d62c6cef65e15177209faf664f11d361cb383797d77280ac900e"
+    },
+    "marine_native-11.webp": {
+      "bytes": 3860044,
+      "sha256": "9bc246dac87f8fd3defb7bd36701d9a4d9cdf3537d837b20bbde304a67b76fb8"
+    },
+    "marine_native-11_n.webp": {
+      "bytes": 1199376,
+      "sha256": "a162cd74c3eb0fb505acc4f3f1a70f9c81f8d64bcd1beefb622bba7b2dc33dc2"
+    },
+    "marine_native-12.webp": {
+      "bytes": 4030216,
+      "sha256": "c3fb07468f0954b33bb6e47dc2c982339c6ad499f37b9f69fb4144e1e99bf427"
+    },
+    "marine_native-12_n.webp": {
+      "bytes": 1264824,
+      "sha256": "330e3d9a0ca34413af82e0725f8aec11cfbd70a5318ff567e17f7b28f8394f82"
+    },
+    "marine_native-13.webp": {
+      "bytes": 4039188,
+      "sha256": "2d8b509092694afeb65dc2ba1ad94c36bbd685b4b8b2c368e084c5cbdeeebdf1"
+    },
+    "marine_native-13_n.webp": {
+      "bytes": 1272804,
+      "sha256": "a353ade9ccd2cd72ca43dd061b5a88d2550fabe2a1b95f6af1e8581cfc7b1ab5"
+    },
+    "marine_native-14.webp": {
+      "bytes": 1055562,
+      "sha256": "6b3c3c809fa4a3bac51d53da00204e446ae8bea3d75dab42fcf5001b2c28f219"
+    },
+    "marine_native-14_n.webp": {
+      "bytes": 336354,
+      "sha256": "28c39d2631e5529d1c7730eca514cb18e52ad20c96acaa88ae0e94bd25888873"
+    },
+    "marine_native-1_n.webp": {
+      "bytes": 457948,
+      "sha256": "f24f94f6404518f3edc2dd8017b992fac008229bc56c1478e567315436f44ced"
+    },
+    "marine_native-2.webp": {
+      "bytes": 1534244,
+      "sha256": "d61ea8d8606ea363098519f6271df6dd2559b622f2a6d6326bce3b4b90a8ff5c"
+    },
+    "marine_native-2_n.webp": {
+      "bytes": 476644,
+      "sha256": "f71b62a5131abe66be7a8a8800c4b01a7859bb964062c2925fc651b1c5e77709"
+    },
+    "marine_native-3.webp": {
+      "bytes": 2313318,
+      "sha256": "5213618c36fc93048e173f5b2729075864e51c663e0e3aaa79fa6fd3469156e3"
+    },
+    "marine_native-3_n.webp": {
+      "bytes": 747308,
+      "sha256": "1c4f8ad2482b3eeeb58ba60be900da8fccbb3634ef6892f4cbf7ef1ffdeb9f7c"
+    },
+    "marine_native-4.webp": {
+      "bytes": 3578364,
+      "sha256": "7b8207df4190a6071ed14eb67722d07d56f9bda2a7b8af3c1e7a302939267b09"
+    },
+    "marine_native-4_n.webp": {
+      "bytes": 1137948,
+      "sha256": "c19adbd5fb94009af254e729c690c9e76e15d894e9f826face9e2b3333738848"
+    },
+    "marine_native-5.webp": {
+      "bytes": 3997436,
+      "sha256": "8e3204dcecaec2ff9f5bf0f19ff31ba7f7f47f676b653961595199609da90bfb"
+    },
+    "marine_native-5_n.webp": {
+      "bytes": 1252736,
+      "sha256": "090d10c87f01b61f4c228846b018dabccf3a19ad89ddd4e1e60c10b114e23736"
+    },
+    "marine_native-6.webp": {
+      "bytes": 3974276,
+      "sha256": "0712027aa57b6bee278faf214c0933be6b4dec7e04f10864b38b138051baa570"
+    },
+    "marine_native-6_n.webp": {
+      "bytes": 1264008,
+      "sha256": "15257c7307a1a6a050947710d634cd7cee0dbf0428c9555d6317b76028def333"
+    },
+    "marine_native-7.webp": {
+      "bytes": 3874302,
+      "sha256": "8ebdde0e1fe734327cfc9354e348d211a06b0f50eb5bda701abc9ccbe88dfb48"
+    },
+    "marine_native-7_n.webp": {
+      "bytes": 1214686,
+      "sha256": "3b9575bc7652335346fcb86821212ba45d2265bf0051e454eca808e49b53ed9a"
+    },
+    "marine_native-8.webp": {
+      "bytes": 4088606,
+      "sha256": "089b019e9ca3d0bc9ea52557f2383ba98a95cada7f1c560290e006f3022ae058"
+    },
+    "marine_native-8_n.webp": {
+      "bytes": 1276234,
+      "sha256": "8c6e66a0f5e7df89cffc1ca0b4e6cf56970e74161b575cb8190db22d24c47985"
+    },
+    "marine_native-9.webp": {
+      "bytes": 4105482,
+      "sha256": "94be5a4262830a1754e3915543632b2845b692f513e7dceffdc53082538a0136"
+    },
+    "marine_native-9_n.webp": {
+      "bytes": 1290516,
+      "sha256": "209a32fa0fd73e640627a12a792199190cb561543dc4384f2a183059f6448ea5"
+    },
+    "marine_native.json": {
+      "bytes": 589499,
+      "sha256": "b790ce1a5e48c0fb5da447e4e4174525ffff1a96b0015a431b937c67e8e8694e"
+    },
+    "marine_native.meta.json": {
+      "bytes": 130889,
+      "sha256": "6b9fedb95e4c40afde52c727d23f15f4defd920a483a257fc59624f48b2efec9"
     },
     "pc/bloater-0.webp": {
       "bytes": 16506360,
@@ -823,6 +1329,46 @@
     "pc/marine_elevated.meta.json": {
       "bytes": 5206,
       "sha256": "d7249bc8cbc2fe21c6b6f0005aeabad10ad8b8f6b16dd2dae4cd3d9c3d292249"
+    },
+    "pc/marine_native-0.webp": {
+      "bytes": 9113634,
+      "sha256": "3d7d44246378dc31d12449f89878f81cf0a2eace4cb403d601ad7fb87048468e"
+    },
+    "pc/marine_native-0_n.webp": {
+      "bytes": 2950404,
+      "sha256": "22f32443ebaabfa621ddd2e4f46a1fd782e739e23604681d2357bd9856569373"
+    },
+    "pc/marine_native-1.webp": {
+      "bytes": 17439402,
+      "sha256": "ca87958f6612df609b674f2772582eebe2fc1a048214ab2eb1d09d362146bf88"
+    },
+    "pc/marine_native-1_n.webp": {
+      "bytes": 5564724,
+      "sha256": "c9fb5b2a15e4d21c5f60193c945b05ba74925f4642594dacb336a0d55a08a2c6"
+    },
+    "pc/marine_native-2.webp": {
+      "bytes": 17211404,
+      "sha256": "17a9429f934ba75fba882619d14f1edabc3fccf17ea625e574641a96fd1588f5"
+    },
+    "pc/marine_native-2_n.webp": {
+      "bytes": 5495704,
+      "sha256": "d8ff8b20a83026a7cb72d3312611bed9ca685fbffc321fa9595cd5144a3a617d"
+    },
+    "pc/marine_native-3.webp": {
+      "bytes": 1799794,
+      "sha256": "149a88ef3490a298f7823edf44dd83f1c4dd6323a36b1727805c9c1fab13dd1b"
+    },
+    "pc/marine_native-3_n.webp": {
+      "bytes": 576748,
+      "sha256": "dc58da7b7a31a3b24bd613c1330afb989c27b2c613ffba8327e3cbd30834d2a0"
+    },
+    "pc/marine_native.json": {
+      "bytes": 590782,
+      "sha256": "07264aabe72f6a2f1e7001bb03dff684d35c29dcff142b287323f9788efff36e"
+    },
+    "pc/marine_native.meta.json": {
+      "bytes": 130609,
+      "sha256": "212c6e03855e9001f71f2e1efa96840490a77d9af47709fbae5b447f21ae33e8"
     },
     "pc/screamer-0.webp": {
       "bytes": 9272578,
@@ -1595,7 +2141,19 @@
     "skitter_shell8.meta.json": {
       "bytes": 1512,
       "sha256": "f1267dce25c072c5ca2b4e3d58a21efc359ec83094425ac1360338632e59ddf4"
+    },
+    "tether-0.webp": {
+      "bytes": 59662,
+      "sha256": "dcf055cc1d62e71569b99d342d4fd7cef904ef45547c58d875672f07a0dce36d"
+    },
+    "tether.json": {
+      "bytes": 845,
+      "sha256": "97899f473a45c60c6620e6ddf70915dbdcc89218093c397f953e0f8ae0242ff1"
+    },
+    "tether.meta.json": {
+      "bytes": 410,
+      "sha256": "107f812b9c413d8c7c520daaf2252d57de15c0063d9056dbec616ed34946dcb8"
     }
   },
-  "version": 1
+  "version": 2
 }

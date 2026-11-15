@@ -1,0 +1,1 @@
+{"colour":{"width":4096,"height":4096,"original":"colour.webp","formats":{"bc7":"colour-bc7.ktx.gz","astc":"colour-astc.ktx.gz"}},"normal":{"width":4096,"height":4096,"original":"normal.webp","formats":{"bc7":"normal-bc7.ktx.gz","astc":"normal-astc.ktx.gz"}},"orm":{"width":4096,"height":4096,"original":"orm.webp","formats":{"bc7":"orm-bc7.ktx.gz","astc":"orm-astc.ktx.gz"}}}

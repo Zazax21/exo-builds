@@ -1,0 +1,11 @@
+{
+  "mode": "renderer3d-only",
+  "removedFiles": 917,
+  "removedBytes": 2860795284,
+  "keptGroundFiles": 10,
+  "removedActorsDir": true,
+  "removedFxDir": true,
+  "packedModels": [
+    "nyx_female"
+  ]
+}

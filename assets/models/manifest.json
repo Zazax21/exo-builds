@@ -1,0 +1,1030 @@
+{
+  "version": 2,
+  "models": {
+    "marine": {
+      "id": "marine",
+      "url": "assets/models/marine.glb",
+      "bytes": 3285864,
+      "triangles": 36401,
+      "bones": 65,
+      "clips": [
+        "walk_f",
+        "walk_fl",
+        "walk_l",
+        "walk_bl",
+        "walk_b",
+        "walk_br",
+        "walk_r",
+        "walk_fr",
+        "run_f",
+        "run_fl",
+        "run_l",
+        "run_bl",
+        "run_b",
+        "run_br",
+        "run_r",
+        "run_fr",
+        "jog_f",
+        "jog_fl",
+        "jog_l",
+        "jog_bl",
+        "jog_b",
+        "jog_br",
+        "jog_r",
+        "jog_fr",
+        "idle",
+        "aim",
+        "death_front",
+        "death_back",
+        "death_right",
+        "death_front_head",
+        "death_back_head",
+        "hand_fire",
+        "hand_along",
+        "hand_hold",
+        "hand_open"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "walker": {
+      "id": "walker",
+      "url": "assets/models/walker.glb",
+      "bytes": 823364,
+      "triangles": 1794,
+      "bones": 67,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "full": "walker_hq"
+    },
+    "runner": {
+      "id": "runner",
+      "url": "assets/models/runner.glb",
+      "bytes": 622052,
+      "triangles": 1700,
+      "bones": 31,
+      "clips": [
+        "idle",
+        "run",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "full": "runner_hq"
+    },
+    "spitter": {
+      "id": "spitter",
+      "url": "assets/models/spitter.glb",
+      "bytes": 673448,
+      "triangles": 1896,
+      "bones": 33,
+      "clips": [
+        "idle",
+        "move",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "full": "spitter_hq"
+    },
+    "tether": {
+      "id": "tether",
+      "url": "assets/models/tether.glb",
+      "bytes": 1979640,
+      "triangles": 4288,
+      "bones": 50,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "full": "tether_hq"
+    },
+    "stalker": {
+      "id": "stalker",
+      "url": "assets/models/stalker.glb",
+      "bytes": 664648,
+      "triangles": 1892,
+      "bones": 19,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "full": "stalker_hq"
+    },
+    "brute": {
+      "id": "brute",
+      "url": "assets/models/brute.glb",
+      "bytes": 1624688,
+      "triangles": 2690,
+      "bones": 30,
+      "clips": [
+        "idle",
+        "move",
+        "attack",
+        "windup",
+        "charge",
+        "stunned",
+        "hit",
+        "death"
+      ],
+      "scale": 0.92,
+      "yawOffset": 0,
+      "full": "brute_hq"
+    },
+    "bloater": {
+      "id": "bloater",
+      "url": "assets/models/bloater.glb",
+      "bytes": 620104,
+      "triangles": 1900,
+      "bones": 19,
+      "clips": [
+        "idle",
+        "move",
+        "fuse",
+        "burst",
+        "hit",
+        "death"
+      ],
+      "scale": 0.95,
+      "yawOffset": 0,
+      "full": "bloater_hq"
+    },
+    "leaper": {
+      "id": "leaper",
+      "url": "assets/models/leaper.glb",
+      "bytes": 826280,
+      "triangles": 2264,
+      "bones": 24,
+      "clips": [
+        "idle",
+        "move",
+        "crouch",
+        "leap",
+        "land",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 0.8,
+      "yawOffset": 0,
+      "full": "leaper_hq"
+    },
+    "crawler": {
+      "id": "crawler",
+      "url": "assets/models/crawler.glb",
+      "bytes": 730484,
+      "triangles": 1689,
+      "bones": 33,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "full": "crawler_hq"
+    },
+    "skitter": {
+      "id": "skitter",
+      "url": "assets/models/skitter.glb",
+      "bytes": 724924,
+      "triangles": 1993,
+      "bones": 21,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "climb",
+        "leap",
+        "land",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 0.88,
+      "yawOffset": 0,
+      "full": "skitter_hq"
+    },
+    "carrier": {
+      "id": "carrier",
+      "url": "assets/models/carrier.glb",
+      "bytes": 1795596,
+      "triangles": 2646,
+      "bones": 47,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "attack",
+        "hatch",
+        "hit",
+        "death"
+      ],
+      "scale": 0.96,
+      "yawOffset": 0,
+      "full": "carrier_hq"
+    },
+    "screamer": {
+      "id": "screamer",
+      "url": "assets/models/screamer.glb",
+      "bytes": 781176,
+      "triangles": 2054,
+      "bones": 23,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "howl",
+        "stagger",
+        "hit",
+        "death"
+      ],
+      "scale": 0.9,
+      "yawOffset": 0,
+      "full": "screamer_hq"
+    },
+    "mender": {
+      "id": "mender",
+      "url": "assets/models/mender.glb",
+      "bytes": 829588,
+      "triangles": 3186,
+      "bones": 18,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "heal",
+        "hit",
+        "death"
+      ],
+      "scale": 0.95,
+      "yawOffset": 0,
+      "full": "mender_hq"
+    },
+    "brood": {
+      "id": "brood",
+      "url": "assets/models/brood.glb",
+      "bytes": 2394036,
+      "triangles": 6987,
+      "bones": 26,
+      "clips": [
+        "idle",
+        "move",
+        "charge",
+        "windup",
+        "attack",
+        "sweep",
+        "spit",
+        "lay",
+        "burrow",
+        "erupt",
+        "stunned",
+        "roar",
+        "call",
+        "silk",
+        "feed",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "full": "brood_hq"
+    },
+    "sentinel": {
+      "id": "sentinel",
+      "url": "assets/models/sentinel.glb",
+      "bytes": 1679980,
+      "triangles": 5863,
+      "bones": 13,
+      "clips": [
+        "idle",
+        "move",
+        "attack",
+        "rockets",
+        "hit",
+        "death"
+      ],
+      "scale": 0.78,
+      "yawOffset": 0,
+      "full": "sentinel_hq"
+    },
+    "drone": {
+      "id": "drone",
+      "url": "assets/models/drone.glb",
+      "bytes": 1225348,
+      "triangles": 7598,
+      "bones": 12,
+      "clips": [
+        "hover",
+        "move",
+        "fire",
+        "fabricate",
+        "scan"
+      ],
+      "scale": 0.64,
+      "yawOffset": 0
+    },
+    "extraction_pod": {
+      "id": "extraction_pod",
+      "url": "assets/models/props/extraction_pod.glb",
+      "bytes": 292312,
+      "triangles": 4600,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "nest_heart": {
+      "id": "nest_heart",
+      "url": "assets/models/props/nest_heart.glb",
+      "bytes": 371148,
+      "triangles": 4800,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "relay": {
+      "id": "relay",
+      "url": "assets/models/relay.glb",
+      "bytes": 738452,
+      "triangles": 15000,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "raven": {
+      "id": "raven",
+      "url": "assets/models/weapons/raven.glb",
+      "bytes": 315848,
+      "triangles": 7796,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "plasma": {
+      "id": "plasma",
+      "url": "assets/models/weapons/plasma.glb",
+      "bytes": 697576,
+      "triangles": 7606,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "breacher": {
+      "id": "breacher",
+      "url": "assets/models/weapons/breacher.glb",
+      "bytes": 792332,
+      "triangles": 9151,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "viper": {
+      "id": "viper",
+      "url": "assets/models/weapons/viper.glb",
+      "bytes": 594280,
+      "triangles": 5548,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "valkyrie": {
+      "id": "valkyrie",
+      "url": "assets/models/weapons/valkyrie.glb",
+      "bytes": 790272,
+      "triangles": 9846,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "pyroclast": {
+      "id": "pyroclast",
+      "url": "assets/models/weapons/pyroclast.glb",
+      "bytes": 728196,
+      "triangles": 8588,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "singularity": {
+      "id": "singularity",
+      "url": "assets/models/weapons/singularity.glb",
+      "bytes": 725544,
+      "triangles": 7780,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "nyx_android_mk1": {
+      "id": "nyx_android_mk1",
+      "url": "assets/models/sanctuary/nyx_android_mk1.glb",
+      "bytes": 311856,
+      "triangles": 11020,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "nyx_android_mk2": {
+      "id": "nyx_android_mk2",
+      "url": "assets/models/sanctuary/nyx_android_mk2.glb",
+      "bytes": 345552,
+      "triangles": 9000,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "prop_streetlight": {
+      "id": "prop_streetlight",
+      "url": "assets/models/props/prop_streetlight.glb",
+      "bytes": 77124,
+      "triangles": 188,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "nyx_female": {
+      "id": "nyx_female",
+      "url": "assets/models/nyx_female.pak",
+      "bytes": 5260892,
+      "triangles": 27655,
+      "bones": 188,
+      "clips": [
+        "idle",
+        "walk",
+        "walk_tactical",
+        "run",
+        "run_tactical",
+        "aim",
+        "dodge",
+        "fire_l",
+        "fire_r",
+        "reload",
+        "veyra_pulse",
+        "cradle_wake",
+        "taunt",
+        "shutdown",
+        "reboot",
+        "hurt"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "packed": true
+    },
+    "havoc": {
+      "id": "havoc",
+      "url": "assets/models/companions/havoc.glb",
+      "bytes": 472304,
+      "triangles": 8999,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "turret": {
+      "id": "turret",
+      "url": "assets/models/companions/turret.glb",
+      "bytes": 372152,
+      "triangles": 5999,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "turret_head": {
+      "id": "turret_head",
+      "url": "assets/models/companions/turret_head.glb",
+      "bytes": 377984,
+      "triangles": 5999,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "marine_hq": {
+      "id": "marine_hq",
+      "url": "assets/models/marine_hq.glb",
+      "bytes": 8915024,
+      "triangles": 95628,
+      "bones": 65,
+      "clips": [
+        "walk_f",
+        "walk_fl",
+        "walk_l",
+        "walk_bl",
+        "walk_b",
+        "walk_br",
+        "walk_r",
+        "walk_fr",
+        "run_f",
+        "run_fl",
+        "run_l",
+        "run_bl",
+        "run_b",
+        "run_br",
+        "run_r",
+        "run_fr",
+        "jog_f",
+        "jog_fl",
+        "jog_l",
+        "jog_bl",
+        "jog_b",
+        "jog_br",
+        "jog_r",
+        "jog_fr",
+        "idle",
+        "aim",
+        "death_front",
+        "death_back",
+        "death_right",
+        "death_front_head",
+        "death_back_head",
+        "hand_fire",
+        "hand_along",
+        "hand_hold",
+        "hand_open"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "relay_hq": {
+      "id": "relay_hq",
+      "url": "assets/models/relay_hq.glb",
+      "bytes": 2376852,
+      "triangles": 40000,
+      "bones": 0,
+      "clips": [],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "warden": {
+      "id": "warden",
+      "url": "assets/models/warden.glb",
+      "bytes": 2191396,
+      "triangles": 6984,
+      "bones": 25,
+      "clips": [
+        "idle",
+        "move",
+        "charge",
+        "windup",
+        "stunned",
+        "slam",
+        "spit",
+        "attack",
+        "roar",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "full": "warden_hq"
+    },
+    "echo": {
+      "id": "echo",
+      "url": "assets/models/echo.glb",
+      "bytes": 2072220,
+      "triangles": 6906,
+      "bones": 34,
+      "clips": [
+        "idle",
+        "move",
+        "scream",
+        "rings",
+        "attack",
+        "stagger",
+        "blink",
+        "roar",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "full": "echo_hq"
+    },
+    "mind": {
+      "id": "mind",
+      "url": "assets/models/mind.glb",
+      "bytes": 1998856,
+      "triangles": 6956,
+      "bones": 44,
+      "clips": [
+        "idle",
+        "move",
+        "attack",
+        "lunge",
+        "raise",
+        "bloom",
+        "roar",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "full": "mind_hq"
+    },
+    "sovereign": {
+      "id": "sovereign",
+      "url": "assets/models/sovereign.glb",
+      "bytes": 2172280,
+      "triangles": 6951,
+      "bones": 33,
+      "clips": [
+        "idle",
+        "move",
+        "volley",
+        "open",
+        "lash",
+        "attack",
+        "roar",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0,
+      "full": "sovereign_hq"
+    },
+    "walker_hq": {
+      "id": "walker_hq",
+      "url": "assets/models/walker_hq.glb",
+      "bytes": 1242584,
+      "triangles": 4199,
+      "bones": 67,
+      "clips": [
+        "idle",
+        "walk",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "runner_hq": {
+      "id": "runner_hq",
+      "url": "assets/models/runner_hq.glb",
+      "bytes": 702684,
+      "triangles": 4200,
+      "bones": 31,
+      "clips": [
+        "idle",
+        "run",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "spitter_hq": {
+      "id": "spitter_hq",
+      "url": "assets/models/spitter_hq.glb",
+      "bytes": 727048,
+      "triangles": 4285,
+      "bones": 33,
+      "clips": [
+        "idle",
+        "move",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "crawler_hq": {
+      "id": "crawler_hq",
+      "url": "assets/models/crawler_hq.glb",
+      "bytes": 777056,
+      "triangles": 4198,
+      "bones": 33,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "skitter_hq": {
+      "id": "skitter_hq",
+      "url": "assets/models/skitter_hq.glb",
+      "bytes": 819184,
+      "triangles": 4200,
+      "bones": 21,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "climb",
+        "leap",
+        "land",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 0.88,
+      "yawOffset": 0
+    },
+    "leaper_hq": {
+      "id": "leaper_hq",
+      "url": "assets/models/leaper_hq.glb",
+      "bytes": 1007004,
+      "triangles": 4546,
+      "bones": 24,
+      "clips": [
+        "idle",
+        "move",
+        "crouch",
+        "leap",
+        "land",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 0.8,
+      "yawOffset": 0
+    },
+    "bloater_hq": {
+      "id": "bloater_hq",
+      "url": "assets/models/bloater_hq.glb",
+      "bytes": 769876,
+      "triangles": 4200,
+      "bones": 19,
+      "clips": [
+        "idle",
+        "move",
+        "fuse",
+        "burst",
+        "hit",
+        "death"
+      ],
+      "scale": 0.95,
+      "yawOffset": 0
+    },
+    "screamer_hq": {
+      "id": "screamer_hq",
+      "url": "assets/models/screamer_hq.glb",
+      "bytes": 858892,
+      "triangles": 5784,
+      "bones": 23,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "howl",
+        "stagger",
+        "hit",
+        "death"
+      ],
+      "scale": 0.9,
+      "yawOffset": 0
+    },
+    "stalker_hq": {
+      "id": "stalker_hq",
+      "url": "assets/models/stalker_hq.glb",
+      "bytes": 888208,
+      "triangles": 5908,
+      "bones": 19,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "mender_hq": {
+      "id": "mender_hq",
+      "url": "assets/models/mender_hq.glb",
+      "bytes": 787032,
+      "triangles": 6363,
+      "bones": 18,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "heal",
+        "hit",
+        "death"
+      ],
+      "scale": 0.95,
+      "yawOffset": 0
+    },
+    "brute_hq": {
+      "id": "brute_hq",
+      "url": "assets/models/brute_hq.glb",
+      "bytes": 856444,
+      "triangles": 5798,
+      "bones": 30,
+      "clips": [
+        "idle",
+        "move",
+        "attack",
+        "windup",
+        "charge",
+        "stunned",
+        "hit",
+        "death"
+      ],
+      "scale": 0.92,
+      "yawOffset": 0
+    },
+    "carrier_hq": {
+      "id": "carrier_hq",
+      "url": "assets/models/carrier_hq.glb",
+      "bytes": 971808,
+      "triangles": 7848,
+      "bones": 47,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "attack",
+        "hatch",
+        "hit",
+        "death"
+      ],
+      "scale": 0.96,
+      "yawOffset": 0
+    },
+    "tether_hq": {
+      "id": "tether_hq",
+      "url": "assets/models/tether_hq.glb",
+      "bytes": 966648,
+      "triangles": 7990,
+      "bones": 50,
+      "clips": [
+        "idle",
+        "move",
+        "walk",
+        "attack",
+        "hit",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "sentinel_hq": {
+      "id": "sentinel_hq",
+      "url": "assets/models/sentinel_hq.glb",
+      "bytes": 978348,
+      "triangles": 11209,
+      "bones": 13,
+      "clips": [
+        "idle",
+        "move",
+        "attack",
+        "rockets",
+        "hit",
+        "death"
+      ],
+      "scale": 0.78,
+      "yawOffset": 0
+    },
+    "brood_hq": {
+      "id": "brood_hq",
+      "url": "assets/models/brood_hq.glb",
+      "bytes": 2968020,
+      "triangles": 19140,
+      "bones": 26,
+      "clips": [
+        "idle",
+        "move",
+        "charge",
+        "windup",
+        "attack",
+        "sweep",
+        "spit",
+        "lay",
+        "burrow",
+        "erupt",
+        "stunned",
+        "roar",
+        "call",
+        "silk",
+        "feed",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "sovereign_hq": {
+      "id": "sovereign_hq",
+      "url": "assets/models/sovereign_hq.glb",
+      "bytes": 2202820,
+      "triangles": 19886,
+      "bones": 33,
+      "clips": [
+        "idle",
+        "move",
+        "volley",
+        "open",
+        "lash",
+        "attack",
+        "roar",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "warden_hq": {
+      "id": "warden_hq",
+      "url": "assets/models/warden_hq.glb",
+      "bytes": 2324592,
+      "triangles": 20000,
+      "bones": 25,
+      "clips": [
+        "idle",
+        "move",
+        "charge",
+        "windup",
+        "stunned",
+        "slam",
+        "spit",
+        "attack",
+        "roar",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "echo_hq": {
+      "id": "echo_hq",
+      "url": "assets/models/echo_hq.glb",
+      "bytes": 2431032,
+      "triangles": 20000,
+      "bones": 34,
+      "clips": [
+        "idle",
+        "move",
+        "scream",
+        "rings",
+        "attack",
+        "stagger",
+        "blink",
+        "roar",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    },
+    "mind_hq": {
+      "id": "mind_hq",
+      "url": "assets/models/mind_hq.glb",
+      "bytes": 2271504,
+      "triangles": 22000,
+      "bones": 44,
+      "clips": [
+        "idle",
+        "move",
+        "attack",
+        "lunge",
+        "raise",
+        "bloom",
+        "roar",
+        "death"
+      ],
+      "scale": 1,
+      "yawOffset": 0
+    }
+  }
+}

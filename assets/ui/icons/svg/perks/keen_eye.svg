@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="dg_keen_eye" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#152638"/>
+      <stop offset="100%" stop-color="#060c13"/>
+    </linearGradient>
+    <radialGradient id="dr_keen_eye" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#e07b24" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#e07b24" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  
+  <polygon points="64,11 117,64 64,117 11,64" fill="url(#dg_keen_eye)" stroke="#e07b24" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="64,15 113,64 64,113 15,64" fill="url(#dr_keen_eye)"/>
+  <polygon points="64,20 108,64 64,108 20,64" fill="none" stroke="#e07b24" stroke-width="1" opacity="0.35"/>
+  <g transform="translate(38,38) scale(2.16)" fill="none" stroke="#f6fbff" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="22" x2="18" y1="12" y2="12"/><line x1="6" x2="2" y1="12" y2="12"/><line x1="12" x2="12" y1="6" y2="2"/><line x1="12" x2="12" y1="22" y2="18"/></g>
+</svg>

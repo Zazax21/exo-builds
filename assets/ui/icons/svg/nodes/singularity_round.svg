@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="ng_singularity_round" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#152638"/>
+      <stop offset="100%" stop-color="#060c13"/>
+    </linearGradient>
+    <radialGradient id="nr_singularity_round" cx="50%" cy="48%" r="52%">
+      <stop offset="0%" stop-color="#ff4a3a" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#ff4a3a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <polygon points="32,12 116,12 116,96 96,116 12,116 12,32" fill="url(#ng_singularity_round)" stroke="#ff4a3a" stroke-width="3.4" stroke-linejoin="round"/>
+  <polygon points="33,14 114,14 114,95 95,114 14,114 14,33" fill="url(#nr_singularity_round)"/>
+  <polygon points="37,20 108,20 108,91 91,108 20,108 20,37" fill="none" stroke="#ff4a3a" stroke-width="1" opacity="0.35"/>
+  <path d="M 100 14 L 114 14 L 114 28 Z M 28 114 L 14 114 L 14 100 Z" fill="#ff4a3a"/>
+  <g transform="translate(34,34) scale(2.5)" fill="none" stroke="#f6fbff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.341 6.484A10 10 0 0 1 10.266 21.85"/><path d="M3.659 17.516A10 10 0 0 1 13.74 2.152"/><circle cx="12" cy="12" r="3"/><circle cx="19" cy="5" r="2"/><circle cx="5" cy="19" r="2"/></g>
+</svg>

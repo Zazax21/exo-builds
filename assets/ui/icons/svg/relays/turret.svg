@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="sg_turret" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#112b3d"/>
+      <stop offset="100%" stop-color="#040b12"/>
+    </linearGradient>
+    <radialGradient id="sr_turret" cx="50%" cy="46%" r="55%">
+      <stop offset="0%" stop-color="#3fe6ff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#3fe6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <path d="M 64 11 L 111 26 L 107 69 C 103 94 87 109 64 118 C 41 109 25 94 21 69 L 17 26 Z" fill="url(#sg_turret)" stroke="#3fe6ff" stroke-width="3.4" stroke-linejoin="round"/>
+  <path d="M 64 11 L 111 26 L 107 69 C 103 94 87 109 64 118 C 41 109 25 94 21 69 L 17 26 Z" fill="url(#sr_turret)"/>
+  <path d="M 64 18 L 103 31 L 100 68 C 96 89 83 102 64 110 C 45 102 32 89 28 68 L 25 31 Z" fill="none" stroke="#3fe6ff" stroke-width="1.1" opacity="0.4"/>
+  <g transform="translate(37,37) scale(2.25)" fill="none" stroke="#eafaff" stroke-width="2.05" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="22" x2="18" y1="12" y2="12"/><line x1="6" x2="2" y1="12" y2="12"/><line x1="12" x2="12" y1="6" y2="2"/><line x1="12" x2="12" y1="22" y2="18"/></g>
+</svg>

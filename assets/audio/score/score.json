@@ -1,0 +1,48 @@
+{
+ "bpm": 128.0,
+ "round": 8,
+ "parts": {
+  "explore": [
+   {
+    "id": "explore",
+    "bars": 16
+   }
+  ],
+  "stir": [
+   {
+    "id": "stir",
+    "bars": 16
+   }
+  ],
+  "build": [
+   {
+    "id": "build",
+    "bars": 8
+   }
+  ],
+  "horde": [
+   {
+    "id": "horde",
+    "bars": 16
+   }
+  ],
+  "last": [
+   {
+    "id": "last",
+    "bars": 8
+   }
+  ],
+  "after": [
+   {
+    "id": "after",
+    "bars": 8
+   }
+  ]
+ },
+ "shots": {
+  "heart": "shot-heart",
+  "drop": "shot-drop",
+  "end": "shot-end",
+  "death": "shot-death"
+ }
+}
